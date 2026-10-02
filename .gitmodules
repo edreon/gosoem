@@ -1,0 +1,5 @@
+[submodule "soem"]
+	path = soem
+	url = https://github.com/edreon/SOEM.git
+	branch = fork-reon-fwtools
+	ignore = untracked
