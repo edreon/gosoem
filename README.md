@@ -31,4 +31,4 @@ Run one of these from the `gosoem` directory after the submodule init above.
 | Linux | `./build_soem.sh` | `soem/install_linux` |
 | Windows, for a Raspberry Pi | `build_soem_linux.bat` | `soem/install_linux` |
 
-`build_soem_linux.bat` needs Zig on `PATH`. The Windows and Linux install directories are build output and are not committed.
+`build_soem.bat` and `build_soem_linux.bat` need Zig on `PATH`. `build_soem.bat` also needs Ninja. The Windows and Linux install directories are build output and are not committed.
